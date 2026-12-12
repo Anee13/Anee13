@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <defs>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  </defs>
+  <style>
+    .box{fill:#0f172a;stroke:#334155;stroke-width:1.5;rx:14}
+    .t{font:700 15px 'Segoe UI',Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}
+    .s{font:12px 'Courier New',monospace;fill:#94a3b8;text-anchor:middle}
+    .n{animation:pulse 4s infinite}
+    .n2{animation-delay:.6s}.n3{animation-delay:1.2s}.n4{animation-delay:1.8s}.n5{animation-delay:2.4s}
+    .flow{stroke:url(#ln);stroke-width:2.5;fill:none;stroke-dasharray:6 8;animation:dash 1.2s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-14}}
+    @keyframes pulse{0%,100%{stroke:#334155}20%{stroke:#38bdf8}}
+  </style>
+  <rect width="1000" height="230" fill="#0b1020" rx="16"/>
+  <text x="500" y="34" class="t" style="font-size:17px;fill:#a78bfa">HOW I SHIP DATA, FROM RAW FILE TO CLIENT DASHBOARD</text>
+  <path id="p" class="flow" d="M110 115 H890"/>
+  <g>
+    <rect class="box n" x="30"  y="75" width="160" height="80"/><text class="t" x="110" y="108">Raw Sources</text><text class="s" x="110" y="130">Excel / CSV / APIs</text>
+    <rect class="box n n2" x="215" y="75" width="160" height="80"/><text class="t" x="295" y="108">Data Factory</text><text class="s" x="295" y="130">pipelines + Gen2</text>
+    <rect class="box n n3" x="400" y="75" width="160" height="80"/><text class="t" x="480" y="108">OneLake</text><text class="s" x="480" y="130">Lakehouse / Warehouse</text>
+    <rect class="box n n4" x="585" y="75" width="160" height="80"/><text class="t" x="665" y="108">ML Models</text><text class="s" x="665" y="130">scikit-learn / TF</text>
+    <rect class="box n n5" x="770" y="75" width="200" height="80"/><text class="t" x="870" y="108">Power BI + Web App</text><text class="s" x="870" y="130">shared with the client</text>
+  </g>
+  <circle r="6" fill="#38bdf8"><animateMotion dur="5s" repeatCount="indefinite" path="M110 115 H890"/></circle>
+  <circle r="6" fill="#f472b6"><animateMotion dur="5s" begin="1.7s" repeatCount="indefinite" path="M110 115 H890"/></circle>
+  <circle r="6" fill="#a78bfa"><animateMotion dur="5s" begin="3.3s" repeatCount="indefinite" path="M110 115 H890"/></circle>
+  <text x="500" y="200" class="s">validate  /  clean  /  model  /  predict  /  visualise  /  deliver</text>
+</svg>
